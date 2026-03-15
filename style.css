@@ -1,0 +1,139 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #0f172a;
+  background-color: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 400ms ease;
+  padding: 1.5rem;
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 1.25rem;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+  padding: 2rem 1.75rem 1.8rem;
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+.app__title {
+  margin: 0 0 0.75rem;
+  font-size: 1.8rem;
+  letter-spacing: 0.03em;
+}
+
+.app__subtitle {
+  margin: 0 0 1.25rem;
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+.app__controls {
+  margin-bottom: 1.5rem;
+}
+
+.mood-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.mood-button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #e2e8f0;
+  color: #0f172a;
+  transition: background-color 200ms ease, color 200ms ease,
+    transform 120ms ease, box-shadow 120ms ease;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+}
+
+.mood-button:focus-visible {
+  outline: 2px solid #0f172a;
+  outline-offset: 2px;
+}
+
+.mood-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.16);
+}
+
+.mood-button--active {
+  color: #0f172a;
+}
+
+.mood-button[data-mood="happy"] {
+  background: linear-gradient(135deg, #facc15, #f97316);
+}
+
+.mood-button[data-mood="calm"] {
+  background: linear-gradient(135deg, #38bdf8, #4ade80);
+}
+
+.mood-button[data-mood="focused"] {
+  background: linear-gradient(135deg, #6366f1, #0ea5e9);
+}
+
+.mood-button[data-mood="tired"] {
+  background: linear-gradient(135deg, #94a3b8, #334155);
+  color: #e2e8f0;
+}
+
+.app__message {
+  border-radius: 0.9rem;
+  background-color: #f8fafc;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+.message {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 1.8rem 1.4rem 1.6rem;
+    border-radius: 1rem;
+  }
+
+  .app__title {
+    font-size: 1.5rem;
+  }
+
+  .mood-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .mood-button {
+    width: 100%;
+    padding: 0.8rem 0.6rem;
+    font-size: 0.9rem;
+  }
+}
+

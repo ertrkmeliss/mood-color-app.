@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mood Color App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1 class="app__title">Mood Color App</h1>
+
+      <section class="app__controls">
+        <p class="app__subtitle">How are you feeling today?</p>
+        <div class="mood-buttons">
+          <button class="mood-button" data-mood="happy">Happy</button>
+          <button class="mood-button" data-mood="calm">Calm</button>
+          <button class="mood-button" data-mood="focused">Focused</button>
+          <button class="mood-button" data-mood="tired">Tired</button>
+        </div>
+      </section>
+
+      <section class="app__message">
+        <p id="mood-message" class="message">
+          Select a mood to get a little boost.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
